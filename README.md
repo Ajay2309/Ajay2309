@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ajay Vishwakarma</h1>
 <h3 align="center">Dedicated Programmer With A Love For Innovation</h3>
-<img src="https://camo.githubusercontent.com/63732e9db3835a445ee75e36345fdea6ff606cb6af0b60c363879900ea5fba71/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f66392f62382f38642f66396238386465656165313031643661383537323036336262363363323836652e676966" width="460px" align="right" alt="">
+<img src="https://camo.githubusercontent.com/63732e9db3835a445ee75e36345fdea6ff606cb6af0b60c363879900ea5fba71/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f66392f62382f38642f66396238386465656165313031643661383537323036336262363363323836652e676966" width="400px" align="right" alt="">
 
 - 💻 I’m currently learning **Data structures & Algorithms**
 
